@@ -16,3 +16,4 @@ si hanno due personaggi, controllabili separatamente tramite controller, hanno c
 
 presente ovviamente mappa con oggetti di varia dimensione e peso
 sarebbe carino avere un contatore di kill per gli uni e per gli altri
+il rampino rampina anche oggetti
