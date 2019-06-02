@@ -15,3 +15,4 @@ si hanno due personaggi, controllabili separatamente tramite controller, hanno c
 * prima della partita vi è uno schermo di selezione del pg, puoi scegliere tra tre teste corpi e piedi, le cui uniche caratteristiche che variano sono peso grandezza e salute, direttamente proporzionali tra di loro.
 
 presente ovviamente mappa con oggetti di varia dimensione e peso
+sarebbe carino avere un contatore di kill per gli uni e per gli altri
