@@ -17,4 +17,7 @@ si hanno due personaggi, controllabili separatamente tramite controller, hanno c
 presente ovviamente mappa con oggetti di varia dimensione e peso
 sarebbe carino avere un contatore di kill per gli uni e per gli altri
 
-il rampino rampina anche oggetti
+la mappa deve avere oggetti in movimento, un esempio è il drone, che porta nuovi oggetti sulla mappa e al quale ci si può rampinare. 
+nella mappa ci sarà presente almeno un pozzo di lava, così da poter avere come meccanica spingere giù nemici con il knockback.
+il rampino rampina anche oggetti, obv
+
